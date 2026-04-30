@@ -17,7 +17,7 @@ import {
   ShoppingBag, Landmark, Package, Cpu, ArrowRight
 } from 'lucide-react';
 
-const LOGIN_API_URL = 'http://192.168.0.34:3000/graphql';
+const LOGIN_API_URL = 'http://192.168.0.33:3000/graphql';
 
 // ═══════════════════════════════════════════════════════════════════════════════
 // FACEBOOK CONFIG
